@@ -1,0 +1,255 @@
+/*index.html styling*/
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#page-wrapper {
+    width: 80vw;
+    margin: 0 auto;
+    text-align: center;
+}
+
+header, footer {
+    background-color: antiquewhite;
+}
+
+header {
+    text-align: left;
+    font-size: calc(2px + 2vw);
+}
+
+footer {
+    font-size: calc(2px + 1vw);
+}
+
+nav {
+    width: 30%;
+    background-color: #C0B9DD;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 100%
+}
+
+nav a {
+    text-decoration: none;
+    font-size: calc(2px + 2vw);
+}
+
+nav li {
+    background-color: #DED9E2;
+    border: 2px solid black;
+    margin: 0 2vw;
+}
+
+main {
+    padding: 1% 1%;
+    background-color: #80A1D4;
+    width: 70%;
+    height: 100vh;
+}
+
+#container {
+    display: flex;
+    width: 100%;
+}
+
+#resume_img {
+    height: 80%;
+    margin-bottom: 20px;
+    max-width: 80%;
+}
+
+.description {
+    margin: 20px 10px;
+    border: solid 2px black;
+    background-color: #F7F4EA;
+    font-size: calc(2px + 1.3vw);
+}
+
+/*Achievements styling */
+#orbital_img {
+    height: 80%;
+    max-width: 80%;
+}
+
+
+/*Competitions Styling */
+#dsta_pic {
+    height: 80%;
+    max-width: 80%;
+    border: solid 2px white;
+    margin: 4px 0;
+}
+
+/* Education Styling */
+.sch_img {
+    height: 30%;
+    max-width: 80%;
+    margin: 2vh 0;
+}
+
+#education_main h1 {
+    font-size: calc(2px + 2vw);
+    margin-top: 5px;
+}
+
+#major-text {
+    font-size: calc(2px + 1.4vw);
+}
+
+.sch-year {
+    font-size: calc(2px + 1.2vw);
+}
+
+
+/* Employment Styling */
+#employment-main h1{
+    font-size: calc(2px + 2vw);
+}
+
+#employment-main h2 {
+    font-size: calc(2px + 1.4vw);
+}
+
+#employment-main h3 {
+    font-size: calc(2px + 1.2vw);
+}
+
+#work_img {
+    margin: 5% 0;
+    height: auto;
+    max-width: 80%;
+}
+
+#work_list {
+    background-color: antiquewhite;
+    font-size: calc(2px + 1.3vw);
+    height: auto;
+    li {
+        margin: 4px 0;
+    }
+}
+
+/* projects-styling */
+.project {
+    background-color: lightgray;
+    margin-bottom: 3%;
+    height: 43%;
+}
+
+.project li {
+    list-style: none;
+    font-size: calc(2px + 1.2vw);
+}
+
+.project h1 {
+    font-size: calc(2px + 2vw);
+}
+
+.project img {
+    max-width: 80%;
+    height: 70%;
+}
+
+#output {
+    font-size: calc(2px + 1.4vw);
+}
+
+#calculator {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#calculator button {
+    font-size: calc(2px + 1vw);
+}
+
+#result {
+    display: flex;
+    justify-content: center;
+    margin-top: 4px;
+}
+
+#result h2 {
+    font-size: calc(2px + 1.4vw);
+    margin: 5px 5px;
+}
+
+#calc-wrapper {
+    background-image: url("img/math.jpg");
+    padding: 5px 0;
+}
+
+.number-field {
+    font-weight: bold;
+    font-size: calc(2px + 1vw)
+}
+
+
+/* Hobbies styling */
+.hobbies {
+    background-color: lightgray;
+    margin-bottom: 5%;
+    height: 45%;
+}
+
+.hobbies img {
+    max-width: 80%;
+    height: 70%;
+}
+
+.hobbies h1 {
+    font-size: calc(2px + 2vw);
+}
+
+.hobbies p {
+    font-size: calc(2px + 1.2vw);
+}
+
+
+/*-----------------------------------*/
+
+@media screen and (max-width: 750px) {
+    #container {
+        flex-direction: column;
+    }
+
+    nav {
+        width: 100%
+    }
+
+    header {
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 100%;
+    }
+
+    nav li {
+        margin: 2vw 0;
+    }
+
+    #intro, #achievement_text {
+        font-size: calc(2px + 2vw);
+    }
+}
+
+/*-----------------------------------*/
+
+@media screen and (max-width: 1000px) {
+    main {
+        width: 100%;
+    }
+}
